@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: rgb(110, 108, 108);
+    color: white    ;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+header .genre-tags {
+    margin-top: 10px;
+
+}
+
+header .genre-tags .tag {
+    display: inline-block;
+    padding: 6px 18px;
+    margin: 4px;
+    background-color: #cffafe;
+    color: #0e7490;
+    border: 1px solid #06b6d4;
+    border-radius: 999px;
+    font-size: 0.9rem;
+}
+
+
+main {
+    width: 900px;
+    margin: auto;
+    padding: 20px;
+
+}
+
+main .profile-card {
+    background-color: white;
+    padding: 40px;
+    margin: 30px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+    text-align: center;
+
+}
+
+main .profile-card .artist-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid #06b6d4;
+    margin-bottom: 20px;
+}
+
+main .profile-card .bio {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: justify;
+}
+
+main .profile-card .bio p {
+    margin-bottom: 15px;
+} 
+
+main .profile-card .stats {
+    margin-top: 30px;
+}
+
+main .profile-card .stats .stat-item {
+    display:inline-block;
+    width: 150px;
+    padding: 20px;
+    background-color: #dfdede;
+    margin: 10px 20px;
+    border-radius: 8px;
+    border: 2px solid #93efff;
+}
+
+main .profile-card .stats .stat-item .stat-value {
+    font-size: 2em;
+    font-weight: bold;
+    color: #06b6d4;
+}
+
+main .profile-card .stats .stat-item .stat-label {
+    font-size: 0.9em;
+    color: #666;
+}
+
+
+main .discography {
+    margin-bottom: 50px;
+}
+
+main .h2 {
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+main .album-card {
+    display: inline-block;
+    width: 260px;
+    margin: 10px;
+    padding: 20px;
+    vertical-align: top;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+main .album-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+main .album-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+main .album-card p {
+    color: #6b7280;
+    margin-bottom: 16px;
+}
+
+
+main .btn-listen {
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: #06b6d4;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 999px;
+    text-align: center;
+}
+
+main .btn-listen:hover {
+    background-color: #0e7490;
+}
+
+
+main .social-links {
+    margin-bottom: 60px;
+    text-align: center;
+    
+    
+}
+
+main .social-btn {
+    display: inline-block;
+    min-width: 140px;
+    margin: 8px;
+    padding: 12px 28px;
+    background-color: #ffffff;
+    color: #0e7490;
+    border: 2px solid #06b6d4;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+main .social-btn:hover {
+    background-color: #06b6d4;
+    color: #ffffff;
+}
+
+
+footer {
+    padding: 30px;
+    background-color:#1a1a1a;
+    color: white;
+    margin-top: 40px;
+    text-align: center;
+}
+
