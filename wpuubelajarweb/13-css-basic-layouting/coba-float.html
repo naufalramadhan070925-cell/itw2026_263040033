@@ -45,7 +45,7 @@
       margin-bottom: 10px;
       border: 4px solid #fff;
       box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    }
+    } 
 
     .img-left{
         float:left
@@ -55,13 +55,23 @@
         float:right
     }
 
+    .clearfix::after {
+      content:"";
+      display: table;
+      clear: both;
+    }
+
+    
+    
     .kolom-container {
       background-color: #f8fafc;
       padding: 10px;
       border-radius: 8px;
+      overflow: auto;
     }
 
     .kolom {
+      float: left;
       width: 31.33%;
       margin: 1%;
       padding: 20px;
@@ -74,9 +84,11 @@
     .gallery-container {
       padding: 10px;
       background-color: #f8fafc;
+      overflow: auto;
     }
 
     .gallery-item {
+      float: left;
       width: 150px;
       height: 150px;
       margin: 10px;
@@ -104,7 +116,7 @@
 
   <h1>Eksperimen CSS Float</h1>
 
-  <section class="text-wrapping">
+  <section class="text-wrapping clearfix">
     <h2>1. Text Wrapping</h2>
     <img src="https://picsum.photos/id/10/200/200" alt="Gambar 1" class="img-left">
     <p>
@@ -112,10 +124,7 @@
     </p>
 
     <img src="https://picsum.photos/id/20/200/200" alt="Gambar 2" class="img-right">
-    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Culpa, voluptatum optio! Iure nam aspernatur ipsam
-      maxime architecto, exercitationem dolores voluptates quia delectus! Animi, illum iusto rerum est consectetur quis
-      vel amet? Nesciunt, harum alias eum fugit nemo fuga sit suscipit unde perferendis necessitatibus earum, possimus
-      similique ipsa voluptatem, hic eaque!
+    <p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Commodi mollitia delectus dignissimos dolore? Velit magnam sit consectetur, sint, omnis pariatur corrupti explicabo accusantium reprehenderit ullam nisi et veniam, beatae ut.
     </p>
   </section>
 
@@ -139,7 +148,7 @@
 
   <section>
     <h2>3. Image Gallery</h2>
-    <div class="gallery-container">
+    <div class="gallery-container clearfix">
       <div class="gallery-item">
         <img src="https://picsum.photos/id/30/150/150" alt="Gallery 1">
       </div>
