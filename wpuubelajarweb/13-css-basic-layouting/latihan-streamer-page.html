@@ -144,6 +144,7 @@ main .bio p{
 
 main .card-container{
    margin-bottom: 60px;
+   text-align: center;
 }
 
 main .card-container .profile-wrapper{
@@ -160,6 +161,135 @@ main .card-container .profile-wrapper img{
    display: block;
    max-width: 600px;
 }
+main .card-container .profile-wrapper .badge{
+   background-color: red;
+   color: white;
+   padding: 10px 20px;
+   border-radius: 10px;
+   font-weight: bold;
+   font-size: 10px;
+   position: absolute;
+   top: 15px;
+   right: 15px;
+   letter-spacing: 1px;
+   box-shadow: 0 4px 10px rgb(0 0 0 / 0.3);
+
+
+}
+
+main .schedule{
+   background-color: #2a0a4a;
+   padding: 30px;
+   border: 1px dashed #ff2e93;
+   margin-bottom: 60px;
+   border-radius: 12px;
+}
+:is(.schedule, .gallery) h3{
+   margin-bottom: 20px;
+   text-align: center;
+   font-size: 24px;
+}
+
+main .schedule ul{
+   list-style: none;
+   text-align: center;
+}
+
+main .schedule ul li{
+   margin-bottom: 10px;
+   padding: 10px;
+   transition: 0.3s;
+   
+}
+main .schedule ul li:nth-child(even){
+   background-color: #18e0d0;
+   border-radius: 6px;
+}
+
+main .schedule ul li:hover{
+   transform: scale(1.02);
+   color: #ff2e93;
+}
+main .schedule ul li b{
+    color: #c026d3
+}
+main .gallery{
+   text-align: center;
+}
+main .gallery h3{
+   text-align: left;
+   margin-bottom: 30px;
+   border-left: 6px solid #18e0d0;
+   padding-left: 15px;
+}
+
+main .gallery .video-item{
+   display: inline-block;
+   width: 23%;
+   margin: 1%;
+   background-color: #ff7a2f;
+   overflow: hidden;
+   border: 1px solid #6a1b9a;
+   text-align: left;
+   border-radius: 15px;
+   transition: 0.3s;
+}
+
+main .gallery .video-item:hover{
+   box-shadow: 0 10px 20px rgba(8, 178, 221, 0.3);
+   transform: translateY(-5px);
+   cursor: pointer;
+}
+main .gallery:has(.video-item:hover) .video-item:not(:hover){
+   opacity: 0.5;
+   filter: grayscale(80%);
+}
+main .gallery .video-item img{
+   width: 100%;
+   height: 120px;
+   object-fit: cover;
+}
+
+
+main .gallery .video-item .video-info{
+   padding: 15px;
+}
+
+main .gallery .video-item .video-info h4{
+   font-size: 15px;
+   margin-bottom: 8px;
+}
+
+main .gallery .video-item .video-info p{
+   font-size: 13px;
+   color: #2a0a4a;
+}
+
+
+.chat-btn {
+      position: fixed;
+      bottom: 35px;
+      right: 35px;
+      width: 70px;
+      height: 70px;
+      background-color: #18e0d0;
+      color: white;
+      border-radius: 50%;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 32px;
+      text-align: center;
+      line-height: 70px;
+      box-shadow: 0 15px 30px rgb(0 0 0 / 0.4);
+      transition: 0.3s;
+    }
+
+.chat-btn:hover {
+      background-color: #ff7a2f;
+      transform: scale(1.1);
+}
+
+
 </style>
 </head>
 <body>
@@ -191,7 +321,7 @@ Beyond the screen, CJM is driven by creativity, consistency, and a love for conn
 <section class="card-container">
 <figure class="profile-wrapper">
 <span class="badge">● LIVE NOW</span>
-<img src="https://picsum.photos/id/96/800/800" alt="Main Profile Display">
+<img src="assets/images/live.webp" alt="Main Profile Display">
 </figure>
 
 </section>
@@ -199,44 +329,41 @@ Beyond the screen, CJM is driven by creativity, consistency, and a love for conn
 <section class="schedule">
 <h3>🎮 Current Streaming Schedule</h3>
 <ul>
-<li>Senin: <b>19.00 - 22.00</b> (Ranked Grind)</li>
-<li>Rabu: <b>19.00 - 22.00</b> (Aim Training)</li>
-<li>Jumat: <b>20.00 - Late</b> (Horror Night Special)</li>
-<li>Sabtu: <b>15.00 - 18.00</b> (Community Tournament)</li>
+<li>Senin: <b>19.00 - 22.00</b> (GTA 6)</li>
+<li>Rabu: <b>19.00 - 22.00</b> (FC 27 Career mod borosia monchengladbach)</li>
+<li>Jumat: <b>20.00 - Late</b> (FC 27 Career mod Timnas Indonesia)</li>
+<li>Sabtu: <b>15.00 - 18.00</b> (FC 27 Career mod Manchester City)</li>
 </ul>
 </section>
 <!-- Highlights Gallery -->
 <section class="gallery">
 <h3>Latest Highlights</h3>
 <figure class="video-item">
-<img src="https://picsum.photos/id/101/400/250" alt="Clip 1">
+<img src="assets/images/gta 6.webp" alt="Clip 1">
 <figcaption class="video-info">
-<h4>Crazy 360 No Scope!</h4>
-<p>1.2M Views • 12 hours ago</p>
+<h4>GTA 6</h4>
+<p>9.1 rb Views • 12 hours ago</p>
 </figcaption>
 </figure>
 <figure class="video-item">
-<img src="https://picsum.photos/id/102/400/250" alt="Clip 2">
+<img src="assets/images/fm27.webp" alt="Clip 2">
 <figcaption class="video-info">
-<h4>New Meta? Best Weapon!</h4>
-<p>850K Views • 1 day ago</p>
+<h4>Football Manager 27!</h4>
+<p>82 rb Views • 1 day ago</p>
 </figcaption>
 </figure>
 <figure class="video-item">
-<img src="https://picsum.photos/id/103/400/250" alt="Clip 3">
+<img src="assets/images/fc27.webp" alt="Clip 3">
 <figcaption class="video-info">
-<h4>Clutch Master: 1 vs 4</h4>
-<p>2.4M Views • 3 days ago</p>
+<h4>Career mod Monchengladbach</h4>
+<p>80 rb Views • 3 days ago</p>
 </figcaption>
 </figure>
 <figure class="video-item">
-<img src="https://picsum.photos/id/104/400/250" alt="Clip 4">
-
- 
-
+<img src="assets/images/mancity.webp" alt="Clip 4">
 <figcaption class="video-info">
-<h4>Top 5 Stream Fails</h4>
-<p>400K Views • 1 week ago</p>
+<h4>Career mod Manchester city</h4>
+<p>400 rb Views • 1 week ago</p>
 </figcaption>
 </figure>
 </section>
